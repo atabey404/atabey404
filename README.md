@@ -8,7 +8,7 @@ I'm an independent learner with a background in Applied Statistics. I enjoy expl
 - 🛠️ Currently building my very first website, [MoyuOffice](https://github.com/atabey404/moyuoffice) — learning and exploring web development along the way.
 - 📕 Love studying different language in this world (currently studying [EN/JP/KR/YUE-HK](https://github.com/atabey404/LanguageLearning.Note))
 - 🎭 An amateur cosplayer.
-- 🐹 An absolute hamster enthusiast! Want to see my little girl? Find her on [Instagram](https://www.instagram.com/can._.ran/)!
+- 🐹 An absolute hamster enthusiast! Want to see my little girl? Find her [here](https://www.instagram.com/can._.ran/)!
 - 🙌 I'm always happy to connect with experienced developers, exchange ideas, learn from others, and collaborate on interesting projects!
 
 ### 📬 Contact Me
