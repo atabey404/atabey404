@@ -1,6 +1,6 @@
 # Hi, I'm a Hobbyist Developer 👋
 
-I'm an independent learner with a background in Applied Statistics. I enjoy exploring data forecasting, software and web development, and I'm also learning English and Japanese. Always curious, always learning!
+I'm an independent learner with a background in Applied Statistics. I enjoy exploring data forecasting, software and web development. Always curious, always learning!
 
 ### 👨‍💻 A Little About Me
 
